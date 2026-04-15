@@ -1,0 +1,8 @@
+# Ignore local configuration and cache folders
+.claudian/
+.obsidian/
+
+# Ignore other common local files
+*.swp
+*.swo
+*~
