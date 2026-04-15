@@ -4,6 +4,8 @@
 - [[Karpathy's LLM Wiki - Full Beginner Setup Guide - YouTube]] — Guide to building a persistent LLM knowledge base using Obsidian and AI agents
 - [[Prompt Engineering in 2025: Complete Guide for ChatGPT, Claude, and Gemini]] — Comprehensive guide on prompt engineering techniques and frameworks
 - [[Anthropic: Model in change, harness in change, Agent architecture stability]] — Analysis of agent system architecture and how to maintain stability despite changing models and tools
+- [[摘要-openclaw-minimax-website]] — OpenClaw+MiniMax M2.7：10分钟做出1000美元高端动效网站
+- [[摘要-claude-mem-persistent-memory]] — Claude-mem 实现永久记忆并节省90% token 的原理解析
 
 ## Entities
 - [[Andre Karpathy]] — 前 OpenAI 联合创始人、特斯拉 AI 总监，LLM Wiki 概念提出者
@@ -19,6 +21,10 @@
 - [[Gemini]] — Google 的大型语言模型家族
 - [[Claude]] — Anthropic 的大型语言模型家族
 - [[Obsidian]] — 本地知识库工具，LLM Wiki 的可视化查看平台
+- [[OpenClaw]] — AI Agent 调度框架，多工具协调中心
+- [[MiniMax]] — 国内领先的多模态 AI 平台
+- [[MiniMax_M2.7]] — MiniMax 最新一代大语言模型
+- [[Claude-mem]] — Claude Code 持久记忆插件，外部记忆增强实现
 
 ## Concepts（概念）
 
@@ -27,6 +33,7 @@
 - [[Context_Engineering]] — 上下文工程：从单个提示到系统上下文管理的范式转变
 - [[Three-Layer_Architecture]] — 三层架构：源文件、Wiki、模式层的解耦设计
 - [[Session_Management]] — 会话管理：任务状态的持久化与恢复机制
+- [[LLM_Framework]] — LLM 应用框架：构建和部署 LLM 应用的结构化方法
 
 ### 提示技术
 - [[Zero_Shot_Prompting]] — 零样本提示：无示例直接提问
@@ -45,10 +52,16 @@
 - [[ReAct]] — ReAct：推理与行动结合的代理范式
 - [[Tree_of_Thoughts]] — 思维树：同时探索多条推理路径
 - [[RAG]] — 检索增强生成：结合外部知识库
+- [[External_Memory_Augmentation]] — 外部记忆增强：在无状态模型旁构建永久有状态基础设施
 
 ## Syntheses（综合分析）
 
 - [[5c-prompt-markdown-note-taking]] — 基于 5C Framework 的 Markdown 知识笔记撰写提示词模板
+
+### AI 网站生成
+- [[AI_Website_Generation_Workflow]] — AI 网站生成工作流：10分钟生成高端动效网站
+- [[Super_Powers]] — Agent 软件开发工作流 Skill，GitHub 15万收藏
+- [[Taste_Skill]] — 设计水平提升 Skill，防止 AI 写出模板味前端
 
 （待创建：框架对比分析、模型特性对比等）
 

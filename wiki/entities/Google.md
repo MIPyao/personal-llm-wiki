@@ -81,6 +81,6 @@ Gemini 系列的原生多模态能力：
 
 ## 关联连接
 - [[Gemini]] — Google 的 LLM 产品
-- [[DeepMind]] — Google 的 AI 研究部门
+- DeepMind — Google 的 AI 研究部门（页面内已有描述）
 - [[摘要-google-prompt-engineering-whitepaper]] — Google 官方白皮书
 - [[摘要-gemini-api-prompting-strategies]] — Gemini API 策略

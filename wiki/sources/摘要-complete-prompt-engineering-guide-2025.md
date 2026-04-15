@@ -40,4 +40,4 @@ last_updated: 2026-04-12
 - [[Prompt_Engineering]] — 提示工程总览
 - [[CRAFT_Framework]] — CRAFT 提示框架
 - [[Claude]] — Anthropic Claude 模型
-- [[ChatGPT]] — OpenAI ChatGPT
+- ChatGPT — OpenAI ChatGPT（实体待创建）

@@ -75,10 +75,12 @@ last_updated: 2026-04-12
 
 ## 关联连接
 - [[5C_Framework]] — 5C 提示契约框架
+- [[5C_Prompt_Contracts]] — 5C 提示契约研究论文
 - [[Chain_of_Thought]] — 思维链详解
 - [[Few_Shot_Prompting]] — 少样本提示
 - [[Context_Engineering]] — 上下文工程
 - [[Zero_Shot_Prompting]] — 零样本提示
+- [[Adaptive_Thinking]] — 自适应思考机制
 - [[摘要-gemini-api-prompting-strategies]] — Gemini 策略来源
 - [[摘要-anthropic-prompting-best-practices]] — Claude 最佳实践来源
 - [[摘要-google-prompt-engineering-whitepaper]] — Google 白皮书来源

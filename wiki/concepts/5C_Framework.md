@@ -127,6 +127,6 @@ last_updated: 2026-04-12
 ## 关联连接
 - [[Prompt_Engineering]] — 提示工程总览
 - [[摘要-5c-prompt-contracts-paper]] — 原始论文来源
-- [[DSL_Prompting]] — 域特定语言提示
-- [[Token_Efficiency]] — Token 效率优化
-- [[Prompt_Design]] — 提示设计方法论
+- DSL_Prompting — 域特定语言提示（概念待创建）
+- Token_Efficiency — Token 效率优化（概念待创建）
+- Prompt_Design — 提示设计方法论（概念待创建）

@@ -20,4 +20,4 @@ tags:
 his is the single reference for prompt engineering with Claude's latest models, including Claude Opus 4.6, Cla...
 
 ## 关联连接
-- [[prompting-best-practices-anthropic]]
+- [[Prompting best practices-Anthropic]]

@@ -18,6 +18,5 @@ Obsidian 是一款本地优先的深度知识管理工具，旨在帮助用户�
 - **适用场景**：长期知识积累、深度思考、第二大脑
 
 ## 关联连接
-- [[摘要-Obsidian-]]
 - [[Notebook_LM]]
 - [[Session_Management]]

@@ -16,5 +16,7 @@ Prompt Builder Team 是一个专注于提示工程最佳实践和内容创建的
 - **相关资源**：提供了 ChatGPT、Claude 和 Gemini 的提示工程最佳实践
 
 ## 关联连接
-- [[摘要-prompt-engineering-in-2025_complete-guide-for-chatgpt-claude-and-gemini-]]
-- [[Prompt_Engineering]]
+- [[摘要-prompt-engineering-in-2025_-complete-guide-for-chatgpt,-claude,-and-gemini]]
+- [[Prompt_Engineering]] — 提示工程总览
+- [[Claude]] — Claude 模型
+- [[Gemini]] — Gemini 模型

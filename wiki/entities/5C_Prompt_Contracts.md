@@ -17,6 +17,8 @@ last_updated: 2026-04-15
 - **相关概念**：上下文工程、提示约束、契约设计模式
 
 ## 关联连接
-- [[摘要-5C-Prompt-Contracts-.pdf-]]
+- [[摘要-5c-prompt-contracts-paper]]
 - [[Context_Engineering]]
 - [[POWER_Framework]]
+- [[5C_Framework]] — 5C 框架的概念延伸
+- [[Prompt_Engineering]] — 提示工程总览

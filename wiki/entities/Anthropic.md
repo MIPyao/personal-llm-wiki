@@ -54,5 +54,5 @@ Claude Sonnet 4.6 和 4.5 支持上下文感知：
 ## 关联连接
 - [[Claude]] — Anthropic 的 LLM 产品
 - [[Prompt_Engineering]] — 提示工程（Anthropic 是重要贡献者）
-- [[Constitutional_AI]] — 宪法 AI 训练方法
+- Constitutional AI — 宪法 AI 训练方法（Anthropic 核心创新）
 - [[摘要-anthropic-prompting-best-practices]] — 官方最佳实践指南

@@ -168,6 +168,5 @@ Claude 使用 Constitutional AI 技术进行训练：
 - [[Prompt_Engineering]] — 提示工程总览
 - [[Anthropic]] — Anthropic 公司
 - [[Adaptive_Thinking]] — 自适应思考机制
-- [[Agentic_Systems]] — 智能体系统
 - [[摘要-anthropic-prompting-best-practices]] — Anthropic 最佳实践
 - [[摘要-ai-prompt-engineering-2025-2026-espo]] — 2025-2026 指南
